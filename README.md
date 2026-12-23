@@ -7,7 +7,7 @@
       <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;•&nbsp;
       <a href="https://colormytree.me/2026/01MAFX65B43GE2CMA3Q24FH6K6"><b>sɪɢɴ ᴍʏ ᴛʀᴇᴇ</b></a> &nbsp;•&nbsp;
       <a href="https://dristalive.straw.page"><b>sᴛʀᴀᴡ.ᴘᴀɢᴇ</b></a>&nbsp;•&nbsp;
-      <a href="https:dristalive.atabook.org"><b>ᴀᴛᴀʙᴏᴏᴋ</b></a> 
+      <a href="https://dristalive.atabook.org"><b>ᴀᴛᴀʙᴏᴏᴋ</b></a> 
   </sub>
   <br>
   <br>

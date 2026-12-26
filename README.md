@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/6ab171cb-a6bf-4ab3-9764-5820d7a7e4a1" width="100%" alt="divider">
+  <img src="https://github.com/user-attachments/assets/07cafb19-1197-41ed-98f3-f0cc34082362" width="100%" alt="divider">
   <br><br>
-  <img width="947" height="1280" src="https://github.com/user-attachments/assets/b1f5270f-e1b7-4e50-89b8-14cb5ef66af4" alt="art">
+  <img <img width="1209" height="1280" src="https://github.com/user-attachments/assets/aa8b0aa6-b676-4169-a31b-b23120a9c037" alt="art">
   <br>
   <sub>
       <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;•&nbsp;
@@ -31,11 +31,11 @@
         ɪ'ᴍ ᴏᴋᴀʏ ᴡɪᴛʜ sʜɪᴘs ᴡɪᴛʜ ᴍʏ ꜰ/ᴏ.<br><br>
         ʜᴀᴠᴇ ǫᴜᴇsᴛɪᴏɴs? ᴀsᴋ ᴍᴇ ғʀᴇᴇʟʏ!
       </p>
-   <img width="1280" height="1280" src="https://github.com/user-attachments/assets/4ba825b5-d61d-46b3-93d6-a03c944b0af6" alt="art2">
+   <img <img width="1957" height="1957" src="https://github.com/user-attachments/assets/c2c5ab32-1449-4683-897f-c6fbddaff0ca" alt="art2">
   <br><br>
 <br>
 <div align="center">
   sᴏᴍᴇ ʟɪɴᴋs ᴀʀᴇ ᴡᴏʀᴋ ɪɴ ᴘʀᴏɢʀᴇss
   <br>
 </div>
-  <img src="https://github.com/user-attachments/assets/6ab171cb-a6bf-4ab3-9764-5820d7a7e4a1" width="100%" alt="divider2">
+  <img src="https://github.com/user-attachments/assets/07cafb19-1197-41ed-98f3-f0cc34082362" width="100%" alt="divider2">

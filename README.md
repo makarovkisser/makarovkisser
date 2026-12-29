@@ -22,7 +22,11 @@
         <i>«ʙᴩᴀᴦ ʍоᴇᴦо ʙᴩᴀᴦᴀ — ʍой дᴩуᴦ.<br>
         ᴨᴩᴀйᴄ, однᴀжды ᴛы узнᴀᴇɯь, чᴛо ϶ᴛоᴛ ᴨᴩинциᴨ ᴩᴀбоᴛᴀᴇᴛ ʙ обᴇ ᴄᴛоᴩоны.»</i>
       </p>
-  <br><br>
+<div align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31p6nozbmz3tsgprkxuz6horjw5e&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31p6nozbmz3tsgprkxuz6horjw5e&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=d01616&bar_color_cover=true">
+  </a>
+</div>
       <p align="center">
         ʜɪ. ɪ'ᴍ ᴅʀɪsᴛᴀ, <br>
         ᴛʜɪs ɴɪᴄᴋɴᴀᴍᴇ ɪs ᴡɪᴛʜ ᴍᴇ sɪɴᴄᴇ 𝟸𝟶𝟷𝟿.<br><br>

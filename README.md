@@ -27,13 +27,16 @@
         ʜɪ. ɪ'ᴍ ᴅʀɪsᴛᴀ, <br>
         ᴛʜɪs ɴɪᴄᴋɴᴀᴍᴇ ɪs ᴡɪᴛʜ ᴍᴇ sɪɴᴄᴇ 𝟸𝟶𝟷𝟿.<br><br>
         ɪ'ᴍ ᴀ ᴍɪʀʀᴏʀ-sᴇʟᴇᴄᴛɪᴠᴇ <br>
-        ᴏɢ ᴍᴀᴋᴀʀᴏᴠ ʏᴜᴍᴇ(ᴏxᴄ) ғᴏʀ 𝟺+ ʏᴇᴀʀs.<br><br>
+        ᴏɢ ᴍᴀᴋᴀʀᴏᴠ ʏᴜᴍᴇ(ᴏxᴄ) ғᴏʀ 𝟺+ ʏᴇᴀʀs.<br>
+        ɪ ᴅᴏ NOT ᴄᴏɴsɪᴅᴇʀ ᴀɴʏ ᴏꜰ ᴍʏ ꜰ/ᴏs ᴍʏ ɪʀʟ ᴘᴀʀᴛɴᴇʀ.<br>
+ɪ ᴅᴏ NOT ꜰᴇᴇʟ ᴀᴛᴛʀᴀᴄᴛᴇᴅ ᴛᴏ ᴛʜᴇɪʀ ɪʀʟs ᴋɪɴs ᴇᴛᴄ. ᴛʜᴇ sᴀᴍᴇ ᴡᴀʏ ɪ'ᴍ ᴀᴛᴛʀᴀᴄᴛᴇᴅ ᴛᴏ ᴛʜᴇ ᴄʜᴀʀᴀᴄᴛᴇʀ.<br><br>
         ɪ'ᴍ ᴏᴋᴀʏ ᴡɪᴛʜ sʜɪᴘs ᴡɪᴛʜ ᴍʏ ꜰ/ᴏ.<br><br>
         ʜᴀᴠᴇ ǫᴜᴇsᴛɪᴏɴs? ᴀsᴋ ᴍᴇ ғʀᴇᴇʟʏ!
       </p>
    <img <img width="1957" height="1957" src="https://github.com/user-attachments/assets/c2c5ab32-1449-4683-897f-c6fbddaff0ca" alt="art2">
   <br><br>
-<br>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=makarovkisser&label=fans&color=red" />
+ <br> 
 <div align="center">
   sᴏᴍᴇ ʟɪɴᴋs ᴀʀᴇ ᴡᴏʀᴋ ɪɴ ᴘʀᴏɢʀᴇss
   <br>

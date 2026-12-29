@@ -4,16 +4,16 @@
   <img <img width="1209" height="1280" src="https://github.com/user-attachments/assets/aa8b0aa6-b676-4169-a31b-b23120a9c037" alt="art">
   <br>
   <sub>
-      <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;•&nbsp;
-      <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;•&nbsp;
-      <a href="https://dristalive.straw.page"><b>sᴛʀᴀᴡ.ᴘᴀɢᴇ</b></a>&nbsp;•&nbsp;
+      <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;..&nbsp;
+      <a href="https://ссылка1.com"><b>ꜰᴏʀ sᴍᴛʜ</b></a> &nbsp;..&nbsp;
+      <a href="https://dristalive.straw.page"><b>sᴛʀᴀᴡ.ᴘᴀɢᴇ</b></a>&nbsp;..&nbsp;
       <a href="https://dristalive.atabook.org"><b>ᴀᴛᴀʙᴏᴏᴋ</b></a> 
   </sub>
   <br>
   <br>
   <p align="center">
         <br>
-        ୨୧ ﹒ ᴄ+ʜ ᴅɴᴄ ʀᴜ/ᴇɴɢ ﹒ ୨୧<br>
+        𝅄 𓏴𓏴 ᴄ+ʜ ᴅɴᴄ ʀᴜ/ᴇɴɢ 𓈒۫‿۪‌‌❊.⌢‌♡゙ࣲۢ<br>
         ɪ ʀᴀʀᴇʟʏ ɪɴᴛ ғɪʀsᴛ, ɪɴᴛ ᴡɪᴛʜ ᴍᴇ ᴘʟs<br>
         ʙᴜsʏ sᴛᴀᴛᴜs = ᴏɴʟɪɴᴇ ʙᴜᴛ sᴏᴍᴇᴛɪᴍᴇs ᴀꜰᴋ/ᴏꜰꜰᴛᴀʙ <br>
         ɪsᴛᴘ sᴘ𝟿ᴡ𝟾 ғʟᴇᴠ
